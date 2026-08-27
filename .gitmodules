@@ -1,0 +1,9 @@
+[submodule "Capstone-Project-Platform-Api-Gateway"]
+	path = Capstone-Project-Platform-Api-Gateway
+	url = https://github.com/thenurisenethma/Capstone-Project-Platform-Api-Gateway.git
+[submodule "Capstone-Project-Platform-Config-Server"]
+	path = Capstone-Project-Platform-Config-Server
+	url = https://github.com/thenurisenethma/Capstone-Project-Platform-Config-Server.git
+[submodule "Capstone-Project-Platform-Service-Registry"]
+	path = Capstone-Project-Platform-Service-Registry
+	url = https://github.com/thenurisenethma/Capstone-Project-Platform-Service-Registry.git
